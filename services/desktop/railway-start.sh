@@ -378,6 +378,7 @@ mark_apps() {
     case "$name" in
       selkies* | Xvfb | nginx | pulseaudio | s6-* | catatonit | podman-init | cupsd | polkitd | udisksd | cron) continue ;;
       mate-session* | mate-panel | mate-settings-* | marco | caja | wnck-applet | clock-applet | notification-ar*) continue ;;
+      labwc | kwin* | Xwayland | pipewire* | wireplumber) continue ;;
       dbus-* | gvfs* | at-spi* | xdg-* | polkit* | startwm* | bash | sh | sudo) continue ;;
       apt* | dpkg*) continue ;;
     esac
